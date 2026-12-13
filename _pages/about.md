@@ -2,7 +2,7 @@
 layout: page
 title: Home
 permalink: /
-description: A personal portfolio homepage for [your name and field].
+description: A personal portfolio homepage for [Chathurya Hetti Arachchi].
 nav: false
 nav_order: 1
 _styles: |
@@ -228,7 +228,7 @@ _styles: |
 <div id="field-atlas">
   <section class="atlas-hero" aria-labelledby="atlas-name">
     <div>
-      <p class="atlas-kicker">[YOUR FIELD] · [YOUR APPROACH] · [YOUR FOCUS]</p>
+      <p class="atlas-kicker">[GIS] · [YOUR APPROACH] · [YOUR FOCUS]</p>
       <h1 class="atlas-name" id="atlas-name">[First name] <span>[Last name]</span></h1>
       <p class="atlas-role">[Role or discipline] <span aria-hidden="true">·</span> [Specialism] <span aria-hidden="true">·</span> [Current focus]</p>
       <p class="atlas-lede">[In one or two sentences, describe the questions you work on, the methods you use, and why your work matters.]</p>
